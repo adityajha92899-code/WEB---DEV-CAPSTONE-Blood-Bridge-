@@ -12,7 +12,7 @@ export default function NearbyMap({ me, alerts = [], donors = [], radiusKm = 25 
 
   useEffect(() => {
     map.current = L.map(el.current, { scrollWheelZoom: false }).setView([me.lat, me.lng], 11);
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(map.current);
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(map.current);
     layer.current = L.layerGroup().addTo(map.current);
     return () => { map.current.remove(); map.current = null; };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps

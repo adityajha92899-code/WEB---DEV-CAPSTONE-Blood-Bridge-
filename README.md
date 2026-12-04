@@ -52,7 +52,16 @@ Production (single container): `docker compose up --build` runs PostgreSQL 16 + 
 *You can also click **Join** to register multiple new Donor or Hospital accounts with any unique email and 8+ character password.*
 
 ## Screenshots
-[screenshots/landing.png]
-[screenshots/donor.png]
-[screenshots/hospital.png]
-[screenshots/admin.png]
+<img width="1024" height="514" alt="image" src="https://github.com/user-attachments/assets/fb0d2dd7-fa83-4e95-a0f6-2a0f412e3120" />
+
+<img width="633" height="937" alt="image" src="https://github.com/user-attachments/assets/f8cd9ff1-8098-4d85-9b0f-467cbd6924f6" />
+
+<img width="1024" height="521" alt="image" src="https://github.com/user-attachments/assets/2a06d0b4-5797-45c1-9b46-8c2642d0c0b9" />
+
+<img width="1024" height="502" alt="image" src="https://github.com/user-attachments/assets/9ce414af-3b33-4c8b-90d8-181f49d78fc6" />
+
+<img width="1024" height="514" alt="image" src="https://github.com/user-attachments/assets/902e5d9d-c577-4052-aaea-25bf2dbe3dd5" />
+
+
+
+

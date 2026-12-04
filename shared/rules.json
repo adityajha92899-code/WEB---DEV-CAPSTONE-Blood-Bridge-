@@ -1,0 +1,21 @@
+{
+  "groups": ["O-", "O+", "A-", "A+", "B-", "B+", "AB-", "AB+"],
+  "canReceive": {
+    "O-": ["O-"],
+    "O+": ["O-", "O+"],
+    "A-": ["O-", "A-"],
+    "A+": ["O-", "O+", "A-", "A+"],
+    "B-": ["O-", "B-"],
+    "B+": ["O-", "O+", "B-", "B+"],
+    "AB-": ["O-", "A-", "B-", "AB-"],
+    "AB+": ["O-", "O+", "A-", "A+", "B-", "B+", "AB-", "AB+"]
+  },
+  "minAge": 18,
+  "maxAge": 65,
+  "minWeightKg": 45,
+  "cooldownDays": {
+    "female": 120,
+    "male": 90
+  },
+  "defaultRadiusKm": 25
+}

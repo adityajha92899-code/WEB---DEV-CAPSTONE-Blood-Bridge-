@@ -2,6 +2,8 @@
 
 Connects hospitals with nearby, compatible and eligible blood donors. All data lives in PostgreSQL.
 
+Live App: https://web-dev-capstone-blood-bridge.onrender.com
+
 ## Setup
 ```bash
 docker compose up -d postgres        # PostgreSQL (or point DATABASE_URL at your own / Neon / Supabase)

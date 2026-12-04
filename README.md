@@ -30,3 +30,27 @@ Production (single container): `docker compose up --build` runs PostgreSQL 16 + 
 - **Live Alerts & Email Queue**: Multi-process Server-Sent Events via PostgreSQL `LISTEN`/`NOTIFY`, automatic re-alerts when a donor's rest period ends, and exponential-backoff email retry queue.
 - **Hospital & Admin Tools**: Verification document & registration-number upload, admin user disable/delete, audit log, maps on both donor and hospital dashboards, PDF donation certificates with signatory & seal, and timezone-aware reports + CSV export.
 - **Deployment & CI**: Multi-stage `Dockerfile`, `docker-compose.yml`, and `.github/workflows/ci.yml`.
+
+
+## Live Deployment
+- **Live App**: https://web-dev-capstone-blood-bridge.onrender.com
+- **API Health**: https://web-dev-capstone-blood-bridge.onrender.com/api/health
+- **GitHub Repository**: https://github.com/adityajha92899-code/WEB---DEV-CAPSTONE-Blood-Bridge-
+
+## Test Accounts & How to Log In
+1. Open https://web-dev-capstone-blood-bridge.onrender.com and click **Log in** at the top right.
+2. Enter any of the credentials below (BloodBridge automatically opens the matching Donor, Hospital, or Admin dashboard):
+
+| Role | Email | Password |
+|---|---|---|
+| **Donor** | `aarav@donor.test` | `Donor@123` |
+| **Hospital** (Verified) | `citycare@hospital.test` | `Hospital@123` |
+| **Admin** | `admin@bloodbridge.app` | `ChangeMe-Admin-123` |
+
+*You can also click **Join** to register multiple new Donor or Hospital accounts with any unique email and 8+ character password.*
+
+## Screenshots
+[screenshots/landing.png]
+[screenshots/donor.png]
+[screenshots/hospital.png]
+[screenshots/admin.png]
